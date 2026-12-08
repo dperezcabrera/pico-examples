@@ -6,7 +6,7 @@ Non-trivial, runnable examples for the [pico ecosystem](https://github.com/dpere
 |---|---|---|
 | [order-service](order-service/) | REST CRUD, repository with derived queries, transactional rollback on business failure | fastapi, sqlalchemy |
 | [api-aggregator](api-aggregator/) | Declarative HTTP clients, retry that absorbs flaky upstreams, circuit breaker failing fast, cached geocoding | fastapi, httpx, resilience, caching |
-| [secure-notes](secure-notes/) | Embedded JWT issuer plus request validation: public reads, authenticated writes, role-gated deletes | fastapi, server-auth, client-auth |
+| [secure-notes](secure-notes/) | Embedded post-quantum (ML-DSA-87) JWT issuer plus request validation: public reads, authenticated writes, role-gated deletes | fastapi, server-auth, client-auth |
 | [worker-invoicing](worker-invoicing/) | DI-aware Celery tasks enqueued by an in-process scheduler | celery, scheduling |
 | [observability-service](observability-service/) | Health indicators wired to business state, prometheus metrics scraped by a real Prometheus (compose), request traces | fastapi, actuator, otel |
 | [runtime-config](runtime-config/) | Hot config reload through POST /actuator/refresh: resilience policies change without restart | fastapi, actuator, resilience |
@@ -19,7 +19,7 @@ Non-trivial, runnable examples for the [pico ecosystem](https://github.com/dpere
 
 ```bash
 cd order-service
-pip install -c https://raw.githubusercontent.com/dperezcabrera/pico-bom/main/2026.15.txt -e ".[dev]"
+pip install -c https://raw.githubusercontent.com/dperezcabrera/pico-bom/main/2026.16.txt -e ".[dev]"
 pytest
 ```
 

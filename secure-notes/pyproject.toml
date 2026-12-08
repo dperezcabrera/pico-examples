@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pico-example-secure-notes"
 version = "0.1.0"
-description = "JWT-protected API: embedded auth server plus role-enforced endpoints"
+description = "Post-quantum JWT-protected API: embedded auth server plus role-enforced endpoints"
 requires-python = ">=3.11"
 dependencies = [
     "pico-fastapi>=0.4.3",
-    "pico-server-auth>=0.2.2",
-    "pico-client-auth>=0.7.1",
+    "pico-server-auth>=0.3.0",
+    "pico-client-auth>=0.8.0",
 ]
 
 [project.optional-dependencies]

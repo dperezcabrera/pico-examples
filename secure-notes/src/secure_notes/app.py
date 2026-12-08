@@ -1,6 +1,6 @@
-"""Notes API protected by the pico auth pair: pico-server-auth issues the
-JWTs (embedded, /api/v1/auth/*) and pico-client-auth validates them on
-every request. Reads are public; writes need a token; deletes need the
+"""Notes API protected by the pico auth pair: pico-server-auth issues
+ML-DSA-87 (post-quantum) JWTs (embedded, /api/v1/auth/*) and
+pico-client-auth validates them on every request. Reads are public; writes need a token; deletes need the
 admin role."""
 
 import itertools
